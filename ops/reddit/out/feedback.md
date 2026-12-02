@@ -1,6 +1,6 @@
 # Reddit Feedback Snapshot
 
-Generated: 2026-12-01T11:59:26.482Z
+Generated: 2026-12-02T10:50:58.704Z
 
 ## languagelearning resource thread comment
 - url: https://www.reddit.com/r/languagelearning/comments/1rkdltm/share_your_resources_march_04_2026/o9fxg28/
